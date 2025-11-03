@@ -1,0 +1,5 @@
+{
+  "version": "1",
+  "entry": "./src/mastra/index.js",
+  "type": "node"
+}
